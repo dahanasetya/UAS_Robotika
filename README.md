@@ -15,8 +15,8 @@ Tiga project simulasi robot **E-puck** menggunakan **Webots R2025a** dan bahasa 
 
 ## Daftar Project
 
-| No | Project | Metode | Folder | Laporan |
-|---|---|---|---|---|
+| No | Project | Metode |
+|---|---|---|
 | 1 | Obstacle Avoidance | State machine, 3 sensor jarak, GPS |
 | 2 | Line Follower Non PID | Logika if/else, 3 sensor garis |
 | 3 | Line Follower PID | Kendali PID, 8 sensor garis |
